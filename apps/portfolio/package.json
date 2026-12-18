@@ -4,6 +4,9 @@
   "version": "0.2.0",
   "private": true,
   "description": "Grant Stampfli's portfolio site: a Nuxt 4 + Tailwind CSS port of the Tailwind Plus Spotlight template, content managed with Nuxt Content, deployed on Vercel",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev --port 3000",
