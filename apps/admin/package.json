@@ -4,6 +4,9 @@
   "version": "0.1.0",
   "private": true,
   "description": "Admin CMS for the resume markdown and the portfolio content (Nuxt 4 + Nuxt UI, deployed on Vercel)",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev --port 3001",
